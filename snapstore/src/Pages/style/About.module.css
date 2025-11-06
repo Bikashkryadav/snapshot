@@ -1,0 +1,153 @@
+.About_coantainer {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-color: black;
+    color: white;
+    height: 100vh;
+    padding: 10px;
+    gap: 20px;
+}
+
+.About_header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
+
+.about_header_left {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.h1 {
+    font-size: large;
+    margin: 0;
+}
+
+.p {
+    font-size: small;
+    line-height: 17px;
+    color: #ccc;
+}
+
+.about_header_right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about_header_right img {
+    width: 100px;
+    height: auto;
+}
+
+.About_Mission {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.about_mission_logos_container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.about_mission_logo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.b {
+    font-size: small;
+}
+
+.About_why {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 10px;
+}
+
+.about_why_all {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.about_why_conatiner {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    width: 50%;
+    gap: 5px;
+}
+
+.about_why_conatiner_right {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.About_out_team {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 10px;
+}
+
+.our_team_details {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: self-start;
+    justify-content: center;
+}
+
+.profile_container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 5px;
+}
+
+.profile_container img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.About_out_online_shop {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+@media screen and (min-width: 768px) {
+    .About_coantainer{
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+    .About_header{
+        width: 50%;
+    }
+    .About_Mission{
+        width: 50%;
+    }
+    .About_why{
+        width: 50%;
+    }
+    .About_out_team{
+        width: 50%;
+    }
+    .About_out_online_shop{
+        width: 50%;
+    }
+}

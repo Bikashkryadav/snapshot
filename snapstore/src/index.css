@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+}
+
+.btn {
+  color: black;
+  background-color: #ffd752;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  padding: 10px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+}

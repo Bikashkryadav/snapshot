@@ -1,0 +1,57 @@
+.browse_header {
+    font-size: larger;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.Browse_container {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.browse_shops_container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.browse_shops {
+    border: 1px solid rgb(110, 110, 110);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px;
+    border-radius: 5px;
+    gap: 10px;
+    width: 60px;
+    text-align: center;
+}
+
+.shops_tittle {
+    padding: 0px;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: capitalize;
+    margin: 0;
+    display: flex;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    background-color: black;
+    text-align: center;
+}
+
+.Bottom_right_p {
+    color: rgb(192, 36, 36);
+    background-color: black;
+}
